@@ -1,0 +1,256 @@
+/* ===================== */
+/* GLOBAL */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #1f1f1f;
+  color: #f5f5f5;
+  margin: 0;
+  scroll-behavior: smooth;
+}
+
+a {
+  color: #00ffe0;
+  text-decoration: none;
+  transition: color 0.3s, transform 0.3s;
+}
+
+a:hover {
+  color: #00c6ff;
+  transform: scale(1.05);
+}
+
+/* ===================== */
+/* HEADER */
+header {
+  background: #292b36;
+  padding: 1rem 0;
+}
+
+header a img {
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+header a img:hover {
+  transform: scale(1.1) rotate(-3deg);
+}
+
+header .nav-link {
+  color: #f5f5f5;
+  font-weight: 500;
+  position: relative;
+  padding: 0.5rem 1rem;
+  text-align: center;
+}
+
+header .nav-link.active::after,
+header .nav-link:hover::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 25%;
+  width: 50%;
+  height: 2px;
+  background: #00ffe0;
+  border-radius: 2px;
+}
+
+/* ===================== */
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  height: 80vh;
+  background: linear-gradient(135deg, #0b0c10, #1f2833);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+/* ===================== */
+/* SECTIONS */
+section {
+  padding: 2rem 1rem;
+  margin-bottom: 2rem;
+}
+
+section h2 {
+  color: #00ffe0;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+section p {
+  color: #ddd;
+  text-align: center;
+}
+
+/* ===================== */
+/* CARDS */
+.row > .col {
+  display: flex;
+}
+
+.card-hover {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #38384a;
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* ==== Images de cards ====
+  - largeur = 100%
+  - hauteur fixe pour toutes
+  - objet centré et contenu visible
+*/
+.card-img-top {
+  width: 100%;
+  height: 250px; /* ajuste si besoin */
+  object-fit: cover;
+  object-position: center;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+/* ==== Corps des cards ====
+  Texte centré verticalement et horizontalement
+*/
+.card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centre horizontalement */
+  justify-content: flex-start;
+  text-align: center; /* centre le texte */
+  padding: 1rem;
+}
+
+.card-body h5 {
+  margin-bottom: 0.75rem;
+  color: #00ffe0; /* couleur néon pour les titres */
+  font-weight: 700;
+}
+
+.card-body p {
+  margin-bottom: 1rem;
+  flex-grow: 1;
+  color: #f0f0f0;
+}
+
+/* ===================== */
+/* BADGES */
+.badge {
+  font-weight: 600;
+  text-transform: uppercase;
+  border-radius: 12px;
+  padding: 0.35em 0.75em;
+  background: linear-gradient(135deg, #ffb347, #ffcc33);
+  color: #1f1f1f;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.badge:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 15px rgba(255,204,51,0.5);
+}
+
+/* ===================== */
+/* BOUTONS */
+.btn-primary {
+  background: linear-gradient(135deg, #00ffe0, #0077ff);
+  border: none;
+  color: #1f1f1f;
+  font-weight: 600;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,255,234,0.5);
+}
+
+/* ===================== */
+/* FORMULAIRES */
+form input, form textarea {
+  background: #38384a;
+  border: 1px solid #555;
+  color: #f0f0f0;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+}
+
+form input:focus, form textarea:focus {
+  outline: none;
+  border-color: #00ffe0;
+  box-shadow: 0 0 10px rgba(0,255,234,0.4);
+}
+
+/* ===================== */
+/* FAQ */
+.accordion-button {
+  background-color: #38384a;
+  color: #f0f0f0;
+  border-radius: 8px;
+}
+
+.accordion-body {
+  background-color: #2b2b38;
+  color: #ddd;
+}
+
+/* ===================== */
+/* FOOTER */
+footer {
+  background: #292b36;
+  color: #ccc;
+  padding: 2rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  text-align: center;
+}
+
+footer a i {
+  transition: transform 0.3s, filter 0.3s;
+}
+
+footer a .bi-instagram {
+  font-size: 2.8rem;
+  background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+footer a .bi-instagram:hover {
+  transform: scale(1.3) rotate(-10deg);
+  filter: drop-shadow(0 0 10px #ff5e7e) drop-shadow(0 0 20px #feda75);
+}
+
+footer .bi-discord {
+  font-size: 2.6rem;
+  color: #5865F2 !important;
+}
+
+footer .bi-discord:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 15px #5865F2);
+}
